@@ -31,8 +31,8 @@
                       {
                           "name":  "client-1.13.11-SNAPSHOT-shaded.jar",
                           "path":  "https://raw.githubusercontent.com/TheTobfather/rshosting/main/stable/client-1.13.11-SNAPSHOT-shaded.jar",
-                          "size":  32399023,
-                          "hash":  "16551e958742bb0f5b8422475419a5bc02ae195f42b5e4c9c7df8b6d14039f4c"
+                          "size":  32399204,
+                          "hash":  "3a7543a97081ed69fe9b611529c68921c9b1ff0d8aa6a8cc1bbedea750382468"
                       }
                   ]
 }
